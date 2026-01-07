@@ -8,7 +8,7 @@
 
 from langchain_community.document_loaders import UnstructuredPDFLoader, OnlinePDFLoader, PyPDFLoader
 
-doc_path = ""
+doc_path = r"C:\Users\Akash\Desktop\Akash\Rag Project\Data\BOI.pdf"
 model = "llama3.2"
 
 if doc_path:
@@ -82,7 +82,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_ollama import ChatOllama
 
 from langchain_core.runnables import RunnablePassthrough
-from langchain_core.retrievers.multi_query import MultiQueryRetriever
+from langchain.retrievers.multi_query import MultiQueryRetriever
 
 # set up our model to use
 llm = ChatOllama(model=model)
